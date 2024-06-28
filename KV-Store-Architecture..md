@@ -21,7 +21,7 @@ end
 third-party-app ->> namespace-manager: requests for new namespace creation. Provides all the data necessary for the creation of namespace (name, description, etc)
 note over namespace-manager: stores all the data and puts the namesapce for pending approval. 
 namespace-manager -->> third-party-app: returns the namespace-id 
-super-admin ->> platform_orchestrator: approves the namespace id
+super-admin ->> namespace-manager: approves the namespace id
 namespace-manager ->> namespace-index: creates a namespace-index canister with profile owner set as third-part-app principal
 note over namespace-manager: updates the namespace canister as approved and stores the canister-id
 third-party-app ->> namespace-manager: requests the canister id for namespace-index
