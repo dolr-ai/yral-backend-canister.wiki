@@ -14,18 +14,18 @@ sequenceDiagram
 actor third-party-app
 actor super-admin
 box purple Yral
-participant platform_orchestrator
+participant namespace-manager
 actor super-admin
 participant namespace-index
 end
-third-party-app ->> platform_orchestrator: requests for new namespace creation. Provides all the data necessary for the creation of namespace (name, description, etc)
-note over platform_orchestrator: stores all the data and puts the namesapce for pending approval. 
-platform_orchestrator -->> third-party-app: returns the namespace-id 
+third-party-app ->> namespace-manager: requests for new namespace creation. Provides all the data necessary for the creation of namespace (name, description, etc)
+note over namespace-manager: stores all the data and puts the namesapce for pending approval. 
+namespace-manager -->> third-party-app: returns the namespace-id 
 super-admin ->> platform_orchestrator: approves the namespace id
-platform_orchestrator ->> namespace-index: creates a namespace-index canister with profile owner set as third-part-app principal
-note over platform_orchestrator: updates the namespace canister as approved and stores the canister-id
-third-party-app ->> platform_orchestrator: requests the canister id for namespace-index
-platform_orchestrator -->> third-party-app: returns the namespace-index canister-id
+namespace-manager ->> namespace-index: creates a namespace-index canister with profile owner set as third-part-app principal
+note over namespace-manager: updates the namespace canister as approved and stores the canister-id
+third-party-app ->> namespace-manager: requests the canister id for namespace-index
+namespace-manager -->> third-party-app: returns the namespace-index canister-id
 third-party-app ->> namespace-index: make subsequent calls to store data.
 
 ```
