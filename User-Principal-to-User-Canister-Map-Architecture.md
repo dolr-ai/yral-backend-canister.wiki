@@ -27,3 +27,8 @@
     IndividualUserCanister -- Return Not current Profile Owner Error --> OffChainAgent
   end
 ```
+
+## Mapping storage in User index
+
+- Store the mapping of canisters in user_indexes that are not actually controllers
+- Store assigned user_index in auth service claims
