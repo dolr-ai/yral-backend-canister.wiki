@@ -9,7 +9,7 @@ Based on the current structure of the individual user canister, we've identified
 - This will lead to the creation of three separate canisters, each handling one of these responsibilities.
 More details can be found in the following issue: https://github.com/dolr-ai/product-roadmap/issues/760
 
-### Phase One: Supporting Both New and Old Canisters
+### Phase 1: Supporting Both New and Old Canisters
 
 As part of **Phase One**, in order to maintain app functionality for both new and existing users, our services need to support **both the old and new canister architectures**.
 
