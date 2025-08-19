@@ -8,6 +8,7 @@ Based on the current structure of the individual user canister, we've identified
 - User details
 - This will lead to the creation of three separate canisters, each handling one of these responsibilities.
 More details can be found in the following issue: https://github.com/dolr-ai/product-roadmap/issues/760
+Here are all the ids for deployed ic service canisters: https://github.com/dolr-ai/hot-or-not-backend-canister/blob/main/canister_ids.json
 
 ## Phase 1: Supporting Both New and Old Canisters
 
