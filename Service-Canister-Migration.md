@@ -34,6 +34,13 @@ sequenceDiagram
 ```
 
 
+#### Offchain API changes
+
+- events API -> https://icp-off-chain-agent.fly.dev/swagger-ui/#/events/handle_bulk_events_v2
+- delete API -> https://icp-off-chain-agent.fly.dev/swagger-ui/#/posts/handle_delete_post_v2
+- report API -> https://icp-off-chain-agent.fly.dev/swagger-ui/#/posts/handle_report_post_v3
+
+
 
 ## Phase 2: Migrate Existing Individual Users to New Service Canisters
 
